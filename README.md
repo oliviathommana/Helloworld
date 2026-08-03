@@ -1,6 +1,6 @@
 # Go Hello World
 
-A simple Hello World program written in Go...
+A simple Hello World program written in Go....
 
 ## Run
 
